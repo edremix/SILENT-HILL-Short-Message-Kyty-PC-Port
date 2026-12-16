@@ -1,7 +1,17 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
-# Silent Hill Short Message PC-Port by edremix — v1.0.0
+# Silent Hill Short Message PC-Port by edremix — v1.0.1
 
-This is the first public-ready Windows package for running **SILENT HILL: The Short Message** through KytyPS5. It is an emulator-based game port, not a native PC conversion or native recompilation.
+## RecompLauncher support
+
+- Adds a schema-based `recomplauncher.json` with Easy Setup for the player's own extracted PS5 game folder and a PS5 title ID check for `PPSA10112`.
+- Adds launcher settings for 16:9, 21:9, and 32:9 output sizes, preserved or stretched ultrawide output, and standard/experimental performance profiles.
+- Starts with the standard 1920×1080 profile without a keyboard prompt when launched by RecompLauncher.
+- Uses RecompLauncher's per-game data folder for Kyty saves, trophies, logs, and shader cache.
+- Adds `Build-PortableRelease.ps1` so the manifest is included at the ZIP root in each portable release. The packaging script excludes the standalone installer and local game/user files.
+- Adds the official theme-aware RecompLauncher badge and documents the current Windows-only, untested Proton/Linux status.
+
+The standalone installer remains a manual setup path; RecompLauncher uses the portable ZIP.
+
+This is an emulator-based game port, not a native PC conversion or native recompilation.
 
 ## Changes and improvements
 
