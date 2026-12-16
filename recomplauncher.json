@@ -1,0 +1,22 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Silent Hill Short Message PC-Port by edremix",
+  "repo": "edremix/SILENT-HILL-Short-Message-Kyty-PC-Port",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your own extracted SILENT HILL: The Short Message PS5 game folder (PPSA10112-app)",
+      "role": "game",
+      "formats": [{ "type": "folder" }],
+      "check": { "file": "eboot.bin" }
+    }
+  ],
+  "start": {
+    "program": ["Start-SilentHill.cmd"],
+    "args": ["{input:game}"]
+  },
+  "saves": ["{install}/Kyty/_SaveData", "{install}/Kyty/_Trophies"]
+}
+
