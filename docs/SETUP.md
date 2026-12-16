@@ -1,5 +1,8 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # First-run setup
+
+## RecompLauncher
+
+Easy Setup asks for your own extracted PS5 game folder. Pick the `PPSA10112-app` folder containing `eboot.bin`. The profile checks the PS5 title ID before Play is enabled. Choose output resolution, ultrawide image handling, and performance profile on the game's Settings page. The default is 1920×1080 with the standard profile; Play starts without a console prompt. RecompLauncher stores saves, trophies, logs, and Kyty's shader cache in the game's per-user data folder.
 
 ## Game folder
 
@@ -7,13 +10,13 @@ Use your own extracted copy of **SILENT HILL: The Short Message** for PS5. In se
 
 ## Display options
 
-At launch, choose an output window size:
+When launching directly, choose an output window size:
 
 - 1920×1080 or 2560×1440 (16:9)
 - 2560×1080 or 3440×1440 (21:9)
 - 5120×1440 (32:9)
 
-For ultrawide output, choose either a proportionally preserved 16:9 image with side bars or stretched output. Stretching does not expand the game's field of view. Larger output sizes may reduce performance.
+For ultrawide output, choose either a proportionally preserved 16:9 image with side bars or stretched output. RecompLauncher has the same options on its Settings page. Stretching does not expand the game's field of view. Larger output sizes may reduce performance.
 
 ## Performance profiles
 
@@ -21,11 +24,11 @@ For ultrawide output, choose either a proportionally preserved 16:9 image with s
 - **AMD CPU patches**: experimental; use for comparison.
 - **Relaxed shader math**: may improve speed with possible accuracy trade-offs.
 
-Change one option at a time and compare the same area. These options do not guarantee higher frame rates. AMD Fluid Motion Frames is controlled in the graphics driver and is not enabled by this launcher.
+Change one option at a time and compare the same area. RecompLauncher exposes these profiles in the game's Settings page. These options do not guarantee higher frame rates. AMD Fluid Motion Frames is controlled in the graphics driver and is not enabled by this launcher.
 
 ## Logs and save data
 
-Kyty output and guest logs are written to `logs`. Save data and trophies are stored under the bundled `Kyty` folder and are included in the RecompLauncher save paths. Do not send logs containing personal paths publicly without reviewing them first.
+Kyty output and guest logs are written to `logs`. RecompLauncher mode writes logs, saves, trophies, and the shader cache under the per-game data folder, keeping them separate from replaceable program files. Manual mode writes logs beside the package and saves/trophies under the bundled `Kyty` folder. Do not send logs containing personal paths publicly without reviewing them first.
 
 ## Current compatibility status
 
