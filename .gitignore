@@ -1,0 +1,10 @@
+config.local.cmd
+logs/
+_installer-stage/
+SilentHill-Portable-*.zip
+*installer*.exe
+*-Setup-*.exe
+*Portable-*.zip
+*v*-windows-x64.zip
+_release-stage-*/
+
