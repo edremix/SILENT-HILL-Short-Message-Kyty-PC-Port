@@ -16,7 +16,7 @@ The public installer contains no game data. You must provide your own game copy.
 
 ## Portable ZIP
 
-Extract the latest `Silent-Hill-Short-Message-PC-Port-by-edremix-v1.0.1-Windows-x64.zip`. Copy `config.example.cmd` to `config.local.cmd`, edit `GAME_DIR` to point to your own extracted game folder, and run `Start-SilentHill.cmd`. The bundled Kyty runtime is used automatically.
+Extract the latest `silent-hill-short-message-pc-port-by-edremix-v1.0.1-windows-x64.zip`. Copy `config.example.cmd` to `config.local.cmd`, edit `GAME_DIR` to point to your own extracted game folder, and run `Start-SilentHill.cmd`. The bundled Kyty runtime is used automatically.
 
 ## Remove the installation
 
