@@ -1,5 +1,12 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # Silent Hill Short Message PC-Port by edremix
+
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+## How to play
+
+Install the portable Windows ZIP from the [GitHub releases](https://github.com/edremix/SILENT-HILL-Short-Message-Kyty-PC-Port/releases). In RecompLauncher, choose your own extracted PS5 game folder when Easy Setup asks for it, then press Play. The folder must contain `eboot.bin` and have the PS5 title ID `PPSA10112`. RecompLauncher settings choose the output resolution, ultrawide image mode, and performance profile.
+
+This project is not yet listed in the RecompLauncher catalog; the badge links to its homepage.
 
 Kyty-based Windows game port for **SILENT HILL: The Short Message**.
 
@@ -7,11 +14,11 @@ This Windows package includes a portable KytyPS5 runtime and a launcher profile 
 
 ## RecompLauncher setup
 
-The release contains `recomplauncher.json`. Easy Setup asks for the user's own extracted `PPSA10112-app` folder containing `eboot.bin`. KytyPS5 is included under `Kyty/`; a separate Kyty installation is not needed. RecompLauncher starts `Start-SilentHill.cmd` with the selected game folder.
+Each portable release ZIP includes `recomplauncher.json` at its root. Easy Setup asks for the user's own extracted PS5 game folder containing `eboot.bin` and checks title ID `PPSA10112`. KytyPS5 is included under `Kyty/`; a separate Kyty installation is not needed. RecompLauncher starts `Start-SilentHill.cmd` with that folder and uses its settings for resolution, aspect handling, and performance. In RecompLauncher mode, the launcher selects 1920×1080 with the standard profile by default and does not wait for console input. Saves, trophies, logs, and the shader cache use RecompLauncher's per-game data folder.
 
 ## Windows installer
 
-Run `Silent-Hill-Short-Message-PC-Port-by-edremix-installer-1.0.0-Windows-x64.exe`. During installation, select your own extracted game folder; setup copies it into the installation directory. The public installer contains no game data. For manual setup, use the portable ZIP and follow [Installation](docs/INSTALLATION.md).
+The standalone setup EXE from v1.0.0 is for manual Windows installation; RecompLauncher does not run installers. For RecompLauncher and portable manual setup, use the portable ZIP and follow [Installation](docs/INSTALLATION.md).
 
 ## Run outside RecompLauncher
 
@@ -21,7 +28,7 @@ Run `Silent-Hill-Short-Message-PC-Port-by-edremix-installer-1.0.0-Windows-x64.ex
 
 The launcher uses the bundled Kyty runtime by default. A local `config.local.cmd` can still point to another Kyty folder for A/B comparisons.
 
-Choose a 16:9 window (1920×1080 or 2560×1440), an ultrawide window (2560×1080 or 3440×1440), or a 32:9 window (5120×1440). On non-16:9 windows, choose between preserving the 16:9 game image with side bars or stretching it to fill the window. Stretching changes proportions; it does not add horizontal field of view. Higher output sizes may reduce performance.
+Choose a 16:9 window (1920×1080 or 2560×1440), an ultrawide window (2560×1080 or 3440×1440), or a 32:9 window (5120×1440). On non-16:9 windows, choose between preserving the 16:9 game image with side bars or stretching it to fill the window. RecompLauncher exposes these as per-game settings; direct manual launch keeps the interactive menu. Stretching changes proportions; it does not add horizontal field of view. Higher output sizes may reduce performance.
 
 These are host window/output sizes; they do not guarantee a lower internal PS5 render resolution. Changing the game's internal resolution would need a separate title-specific Kyty patch, which this profile does not include.
 
@@ -34,6 +41,8 @@ On the author's AMD Radeon RX 7900 XT / Ryzen 7 9800X3D system, gameplay was rep
 The captured gameplay overlay showed high memory use (27.7 GB RAM and 12.9/13.6 GB VRAM) while the game ran near 20 FPS. Kyty's log later showed shader-cache hits without misses, so missing-shader compilation was not the main limit in that observed section. Closing GPU-heavy and memory-heavy apps may reduce memory pressure, though it may not raise the base frame rate if the emulator remains GPU-limited.
 
 AMD Fluid Motion Frames 2.1 was enabled in Adrenalin, but generated-frame output was not separately measured. It may smooth displayed motion, but it does not improve the game's underlying simulation/render rate and can add artifacts or latency. It is not configured by this package.
+
+Only the portable Windows build is shipped. Linux, Proton, and Steam Deck behavior have not been tested.
 
 ## KytyPS5 notices and source
 
