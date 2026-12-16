@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 {
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
@@ -7,16 +6,60 @@ Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' 
   "inputs": [
     {
       "id": "game",
-      "label": "Your own extracted SILENT HILL: The Short Message PS5 game folder (PPSA10112-app)",
+      "label": "Your extracted PS5 game folder (PPSA10112)",
+      "help": "Choose the folder containing eboot.bin. RecompLauncher checks the PS5 title ID.",
       "role": "game",
       "formats": [{ "type": "folder" }],
-      "check": { "file": "eboot.bin" }
+      "check": { "file": "eboot.bin", "ids": ["PPSA10112"] }
     }
   ],
   "start": {
     "program": ["Start-SilentHill.cmd"],
     "args": ["{input:game}"]
   },
-  "saves": ["{install}/Kyty/_SaveData", "{install}/Kyty/_Trophies"]
+  "settings": [
+    {
+      "id": "resolution",
+      "label": "Output resolution",
+      "help": "Sets the emulator window size; it does not change the game's internal render resolution.",
+      "group": "Display",
+      "in": "args",
+      "choices": [
+        { "label": "16:9 — 1920×1080 (recommended)", "args": ["--resolution=1920x1080"] },
+        { "label": "16:9 — 2560×1440", "args": ["--resolution=2560x1440"] },
+        { "label": "21:9 — 2560×1080", "args": ["--resolution=2560x1080"] },
+        { "label": "21:9 — 3440×1440", "args": ["--resolution=3440x1440"] },
+        { "label": "32:9 — 5120×1440", "args": ["--resolution=5120x1440"] }
+      ]
+    },
+    {
+      "id": "aspect",
+      "label": "Ultrawide image",
+      "help": "Only applies to 21:9 and 32:9 output. Preserve the 16:9 image or stretch it; neither adds field of view.",
+      "group": "Display",
+      "in": "args",
+      "choices": [
+        { "label": "Preserve 16:9 with side bars", "args": ["--aspect=preserve"] },
+        { "label": "Stretch to fill", "args": ["--aspect=stretch"] }
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performance profile",
+      "help": "The AMD patch and relaxed shader math are experimental and may affect stability or accuracy.",
+      "group": "Performance",
+      "in": "args",
+      "choices": [
+        { "label": "Standard (recommended)", "args": ["--profile=standard"] },
+        { "label": "AMD CPU patches (experimental)", "args": ["--profile=amd-cpu"] },
+        { "label": "Relaxed shader math (experimental)", "args": ["--profile=relaxed-shader-float"] }
+      ]
+    }
+  ],
+  "folders": {
+    "logs": [{ "path": "{data}/logs" }],
+    "cache": [{ "path": "{data}/_PipelineCache" }]
+  },
+  "saves": ["{data}/_SaveData", "{data}/_Trophies"]
 }
 
