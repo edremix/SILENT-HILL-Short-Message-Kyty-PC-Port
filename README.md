@@ -4,6 +4,8 @@
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
+
 ## How to play
 
 Install the portable Windows ZIP from the [current v1.0.1 GitHub release](https://github.com/edremix/SILENT-HILL-Short-Message-Kyty-PC-Port/releases/tag/v1.0.1). In RecompLauncher, choose your own extracted PS5 game folder when Easy Setup asks for it, then press Play. The folder must contain `eboot.bin` and have the PS5 title ID `PPSA10112`. RecompLauncher settings choose the output resolution, ultrawide image mode, and performance profile.
