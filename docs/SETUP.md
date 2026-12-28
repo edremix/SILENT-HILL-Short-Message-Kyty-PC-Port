@@ -2,7 +2,7 @@
 
 ## RecompLauncher
 
-Easy Setup asks for your own extracted PS5 game folder. Pick the `PPSA10112-app` folder containing `eboot.bin`. The profile checks the PS5 title ID before Play is enabled. Choose output resolution, ultrawide image handling, and performance profile on the game's Settings page. The default is 1920×1080 with the standard profile; Play starts without a console prompt. RecompLauncher stores saves, trophies, logs, and Kyty's shader cache in the game's per-user data folder.
+Easy Setup asks for your own extracted PS5 game folder. Pick the `PPSA10112-app` folder containing `eboot.bin`. The profile checks the PS5 title ID before Play is enabled. Choose output resolution, ultrawide image handling, performance profile, and console language on the game's Settings page. English (United States) is the default console language. Play starts without a console prompt. RecompLauncher stores saves, trophies, logs, and Kyty's shader cache in the game's per-user data folder.
 
 ## Game folder
 
@@ -17,6 +17,10 @@ When launching directly, choose an output window size:
 - 5120×1440 (32:9)
 
 For ultrawide output, choose either a proportionally preserved 16:9 image with side bars or stretched output. RecompLauncher has the same options on its Settings page. Stretching does not expand the game's field of view. Larger output sizes may reduce performance.
+
+## Console language
+
+When launching directly, the launcher asks for a PS5 console language ID from 0 to 30. RecompLauncher exposes the same choices by name under Console language. English (United States), ID 1, is the default. This sets the language Kyty reports to the game; it does not add translations that are absent from the game files.
 
 ## Performance profiles
 
@@ -33,4 +37,3 @@ Kyty output and guest logs are written to `logs`. RecompLauncher mode writes log
 ## Current compatibility status
 
 On the author's AMD Radeon RX 7900 XT and Ryzen 7 9800X3D, gameplay was reported at roughly 20–35 FPS. A prior session crashed after the second save point, so full-game stability is not established. Performance and stability vary by Kyty build, driver, hardware, and game area.
-

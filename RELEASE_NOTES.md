@@ -1,12 +1,14 @@
-# Silent Hill Short Message PC-Port by edremix — v1.0.1
+# Silent Hill Short Message PC-Port by edremix — v1.0.2
 
 ## RecompLauncher support
 
 - Adds a schema-based `recomplauncher.json` with Easy Setup for the player's own extracted PS5 game folder and a PS5 title ID check for `PPSA10112`.
 - Adds launcher settings for 16:9, 21:9, and 32:9 output sizes, preserved or stretched ultrawide output, and standard/experimental performance profiles.
+- Adds a console-language setting with all 31 languages supported by the bundled KytyPS5 build; English (United States) is the default.
+- Adds the same language selection to the normal direct-launch menu.
 - Starts with the standard 1920×1080 profile without a keyboard prompt when launched by RecompLauncher.
 - Uses RecompLauncher's per-game data folder for Kyty saves, trophies, logs, and shader cache.
-- Adds `Build-PortableRelease.ps1` so the manifest is included at the ZIP root in each portable release. The packaging script excludes the standalone installer and local game/user files.
+- Adds `Build-PortableRelease.ps1` so the manifest is included at the ZIP root in each portable release. The packaging script rejects an empty launcher and excludes the standalone installer, game/user files, and Kyty runtime caches.
 - Adds the official theme-aware RecompLauncher badge and documents the current Windows-only, untested Proton/Linux status.
 
 The standalone installer remains a manual setup path; RecompLauncher uses the portable ZIP.
@@ -31,7 +33,7 @@ The public ZIP and installer contain **no game files, firmware, keys, saves, sha
 
 ## Compatibility status
 
-On the author's AMD Radeon RX 7900 XT and Ryzen 7 9800X3D, gameplay was reported at roughly 20–35 FPS. A prior session reached the second save point and then crashed. Full-game stability is not established. Treat v1.0.0 as the first packaged release, not a claim that the game is fully playable from start to finish.
+On the author's AMD Radeon RX 7900 XT and Ryzen 7 9800X3D, gameplay was reported at roughly 20–35 FPS. A prior session reached the second save point and then crashed. Full-game stability is not established; this release does not claim full-game playability.
 
 The ultrawide modes change the emulator output window only. Preserved mode uses side bars; stretch mode changes image proportions. Neither mode provides native ultrawide field of view. DLSS, FSR, and frame generation are not implemented or validated by this project.
 

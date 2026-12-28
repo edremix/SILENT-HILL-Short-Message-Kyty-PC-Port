@@ -8,7 +8,7 @@
 
 ## How to play
 
-Install the portable Windows ZIP from the [current v1.0.1 GitHub release](https://github.com/edremix/SILENT-HILL-Short-Message-Kyty-PC-Port/releases/tag/v1.0.1). In RecompLauncher, choose your own extracted PS5 game folder when Easy Setup asks for it, then press Play. The folder must contain `eboot.bin` and have the PS5 title ID `PPSA10112`. RecompLauncher settings choose the output resolution, ultrawide image mode, and performance profile.
+Install the portable Windows ZIP from the [v1.0.2 GitHub release](https://github.com/edremix/SILENT-HILL-Short-Message-Kyty-PC-Port/releases/tag/v1.0.2). In RecompLauncher, choose your own extracted PS5 game folder when Easy Setup asks for it, then press Play. The folder must contain `eboot.bin` and have the PS5 title ID `PPSA10112`. RecompLauncher settings choose the output resolution, ultrawide image mode, performance profile, and console language.
 
 The project is [listed on RecompLauncher](https://recomplauncher.com/game/silent-hill-short-message-kyty-pc-port) as a Kyty-based package. The badge links to its game page.
 
@@ -18,7 +18,7 @@ This Windows package includes a portable KytyPS5 runtime and a launcher profile 
 
 ## RecompLauncher setup
 
-Each portable release ZIP includes `recomplauncher.json` at its root. Easy Setup asks for the user's own extracted PS5 game folder containing `eboot.bin` and checks title ID `PPSA10112`. KytyPS5 is included under `Kyty/`; a separate Kyty installation is not needed. RecompLauncher starts `Start-SilentHill.cmd` with that folder and uses its settings for resolution, aspect handling, and performance. In RecompLauncher mode, the launcher selects 1920×1080 with the standard profile by default and does not wait for console input. Saves, trophies, logs, and the shader cache use RecompLauncher's per-game data folder.
+Each portable release ZIP includes `recomplauncher.json` at its root. Easy Setup asks for the user's own extracted PS5 game folder containing `eboot.bin` and checks title ID `PPSA10112`. KytyPS5 is included under `Kyty/`; a separate Kyty installation is not needed. RecompLauncher starts `Start-SilentHill.cmd` with that folder and uses its settings for resolution, aspect handling, performance, and console language. English (United States) is the default console language. In RecompLauncher mode, the launcher selects 1920×1080 with the standard profile by default and does not wait for console input. Saves, trophies, logs, and the shader cache use RecompLauncher's per-game data folder.
 
 ## Windows installer
 
@@ -32,7 +32,7 @@ The standalone setup EXE from v1.0.0 is for manual Windows installation; RecompL
 
 The launcher uses the bundled Kyty runtime by default. A local `config.local.cmd` can still point to another Kyty folder for A/B comparisons.
 
-Choose a 16:9 window (1920×1080 or 2560×1440), an ultrawide window (2560×1080 or 3440×1440), or a 32:9 window (5120×1440). On non-16:9 windows, choose between preserving the 16:9 game image with side bars or stretching it to fill the window. RecompLauncher exposes these as per-game settings; direct manual launch keeps the interactive menu. Stretching changes proportions; it does not add horizontal field of view. Higher output sizes may reduce performance.
+Choose a 16:9 window (1920×1080 or 2560×1440), an ultrawide window (2560×1080 or 3440×1440), or a 32:9 window (5120×1440). On non-16:9 windows, choose between preserving the 16:9 game image with side bars or stretching it to fill the window. RecompLauncher exposes these as per-game settings; direct manual launch keeps the interactive menu. The console-language setting passes one of KytyPS5's supported PS5 language IDs to the game; English (United States) is the default. The game still needs to contain the selected language. Stretching changes proportions; it does not add horizontal field of view. Higher output sizes may reduce performance.
 
 These are host window/output sizes; they do not guarantee a lower internal PS5 render resolution. Changing the game's internal resolution would need a separate title-specific Kyty patch, which this profile does not include.
 
@@ -51,6 +51,8 @@ The current 1.0.1 release ships only the portable Windows build; the historical 
 ## KytyPS5 notices and source
 
 The bundled runtime is KytyPS5 build `d3e3251` (`KytyPS5-2026-12-04-d3e3251`). KytyPS5 is licensed under GPL-2.0-only. Its license and original Kyty MIT notice are included with the runtime, along with the third-party notices shipped in the Kyty distribution. The corresponding source is available from the [KytyPS5 source repository](https://github.com/KytyPS5/KytyPS5/tree/KytyPS5-2026-12-04-d3e3251) and the [matching release](https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251).
+
+See [Bundled KytyPS5 runtime](docs/KYTY-RUNTIME.md) for the included build identifier, launcher options, and release verification details.
 
 Do not include game files, extracted assets, saves, keys, shader caches, or other user data in a public release. Players must provide their own game copy. This project is not affiliated with Konami or Sony.
 

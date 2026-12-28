@@ -54,6 +54,46 @@
         { "label": "AMD CPU patches (experimental)", "args": ["--profile=amd-cpu"] },
         { "label": "Relaxed shader math (experimental)", "args": ["--profile=relaxed-shader-float"] }
       ]
+    },
+    {
+      "id": "console-language",
+      "label": "Console language",
+      "help": "Sets the PS5 system language exposed to the game. The game may only include some languages in its own files.",
+      "group": "System",
+      "in": "args",
+      "choices": [
+        { "label": "English (United States) — default", "args": ["--console-language", "1"] },
+        { "label": "Japanese", "args": ["--console-language", "0"] },
+        { "label": "French (France)", "args": ["--console-language", "2"] },
+        { "label": "Spanish (Spain)", "args": ["--console-language", "3"] },
+        { "label": "German", "args": ["--console-language", "4"] },
+        { "label": "Italian", "args": ["--console-language", "5"] },
+        { "label": "Dutch", "args": ["--console-language", "6"] },
+        { "label": "Portuguese (Portugal)", "args": ["--console-language", "7"] },
+        { "label": "Russian", "args": ["--console-language", "8"] },
+        { "label": "Korean", "args": ["--console-language", "9"] },
+        { "label": "Chinese (Traditional)", "args": ["--console-language", "10"] },
+        { "label": "Chinese (Simplified)", "args": ["--console-language", "11"] },
+        { "label": "Finnish", "args": ["--console-language", "12"] },
+        { "label": "Swedish", "args": ["--console-language", "13"] },
+        { "label": "Danish", "args": ["--console-language", "14"] },
+        { "label": "Norwegian", "args": ["--console-language", "15"] },
+        { "label": "Polish", "args": ["--console-language", "16"] },
+        { "label": "Portuguese (Brazil)", "args": ["--console-language", "17"] },
+        { "label": "English (United Kingdom)", "args": ["--console-language", "18"] },
+        { "label": "Turkish", "args": ["--console-language", "19"] },
+        { "label": "Spanish (Latin America)", "args": ["--console-language", "20"] },
+        { "label": "Arabic", "args": ["--console-language", "21"] },
+        { "label": "French (Canada)", "args": ["--console-language", "22"] },
+        { "label": "Czech", "args": ["--console-language", "23"] },
+        { "label": "Hungarian", "args": ["--console-language", "24"] },
+        { "label": "Greek", "args": ["--console-language", "25"] },
+        { "label": "Romanian", "args": ["--console-language", "26"] },
+        { "label": "Thai", "args": ["--console-language", "27"] },
+        { "label": "Vietnamese", "args": ["--console-language", "28"] },
+        { "label": "Indonesian", "args": ["--console-language", "29"] },
+        { "label": "Ukrainian", "args": ["--console-language", "30"] }
+      ]
     }
   ],
   "folders": {
@@ -62,4 +102,3 @@
   },
   "saves": ["{data}/_SaveData", "{data}/_Trophies"]
 }
-
