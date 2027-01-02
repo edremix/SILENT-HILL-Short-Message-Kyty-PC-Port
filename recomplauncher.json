@@ -15,7 +15,8 @@
   ],
   "start": {
     "program": ["Start-SilentHill.cmd"],
-    "args": ["{input:game}"]
+    "args": ["{input:game}"],
+    "opens": "game"
   },
   "settings": [
     {
